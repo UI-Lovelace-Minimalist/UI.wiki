@@ -34,43 +34,43 @@ This "theme" is designed with an open structure in mind, that's why it is possib
 </tr>
 <tr>
 <td>AirCondition card</td>
-<td><a href="https://github.com/UI-Lovelace-Minimalist/UI/tree/main/custom_cards/custom_card_tpx01_aircondition/readme.md">more information</a></td>
+<td><a href="https://github.com/UI-Lovelace-Minimalist/UI/tree/main/custom_cards/custom_card_tpx01_aircondition/readme">more information</a></td>
 <td>2-line card to control your air condition.</td>
 <td>tpx01</td>
 </tr>
 <tr>
 <td>DWD pollen card</td>
-<td><a href="https://github.com/UI-Lovelace-Minimalist/UI/tree/main/custom_cards/custom_card_paddy_dwd_pollen/readme.md">more information</a></td>
+<td><a href="https://github.com/UI-Lovelace-Minimalist/UI/tree/main/custom_cards/custom_card_paddy_dwd_pollen/readme">more information</a></td>
 <td>Card to show the DWD pollen warning</td>
 <td>paddy0174</td>
 </tr>
 <tr>
 <td>Flower card</td>
-<td><a href="https://github.com/UI-Lovelace-Minimalist/UI/tree/main/custom_cards/custom_card_schumijo_flower/readme.md">more information</a></td>
+<td><a href="https://github.com/UI-Lovelace-Minimalist/UI/tree/main/custom_cards/custom_card_schumijo_flower/readme">more information</a></td>
 <td>Card to show a plant status</td>
 <td>schumijo</td>
 </tr>
 <tr>
 <td>NAS card</td>
-<td><a href="https://github.com/UI-Lovelace-Minimalist/UI/tree/main/custom_cards/custom_card_nas/readme.md">more information</a></td>
+<td><a href="https://github.com/UI-Lovelace-Minimalist/UI/tree/main/custom_cards/custom_card_nas/readme">more information</a></td>
 <td>A card to show values from your NAS.</td>
 <td></td>
 </tr>
 <tr>
 <td>Playstation card</td>
-<td><a href="https://github.com/UI-Lovelace-Minimalist/UI/tree/main/custom_cards/custom_card_playstation/readme.md">more information</a></td>
+<td><a href="https://github.com/UI-Lovelace-Minimalist/UI/tree/main/custom_cards/custom_card_playstation/readme">more information</a></td>
 <td>Card to show...</td>
 <td></td>
 </tr>
 <tr>
 <td>Waste collection card</td>
-<td><a href="https://github.com/UI-Lovelace-Minimalist/UI/tree/main/custom_cards/custom_card_paddy_waste_collection/readme.md">more information</a></td>
+<td><a href="https://github.com/UI-Lovelace-Minimalist/UI/tree/main/custom_cards/custom_card_paddy_waste_collection/readme">more information</a></td>
 <td>Card to show the next waste collection date</td>
 <td>paddy0174</td>
 </tr>
 <tr>
 <td>Welcome card</td>
-<td><a href="https://github.com/UI-Lovelace-Minimalist/UI/tree/main/custom_cards/custom_card_paddy_welcome/readme.md">more information</a></td>
+<td><a href="https://github.com/UI-Lovelace-Minimalist/UI/tree/main/custom_cards/custom_card_paddy_welcome/readme">more information</a></td>
 <td>Card to show a welcome message and optionally weather data, the current date or a news block.</td>
 <td>paddy0174</td>
 </tr>

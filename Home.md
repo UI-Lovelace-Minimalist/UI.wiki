@@ -42,14 +42,14 @@ This is a living project and all input is very welcome! If you configured and de
 <tr>
 <td style="vertical-align: top;">
   <p>
-    <a href="installation.md">Installation</a><br>
-    <a href="installation-yaml.md">&raquo;&nbsp;in yaml-mode</a><br>
+    <a href="installation">Installation</a><br>
+    <a href="installation-yaml">&raquo;&nbsp;in yaml-mode</a><br>
     &nbsp;&nbsp;<a href="installation-yaml#installation-of-non-english-languages">&raquo;&nbsp;of non english language</a><br>
-    <a href="installation-ui.md">&raquo;&nbsp;in UI-mode</a><br>
-    <a href="installation-custom_cards.md">&raquo;&nbsp;of custom-cards</a>
+    <a href="installation-ui">&raquo;&nbsp;in UI-mode</a><br>
+    <a href="installation-custom_cards">&raquo;&nbsp;of custom-cards</a>
   </p>
   <p>
-    <a href="installation-update.md">Update</a><br>
+    <a href="installation-update">Update</a><br>
     <a href="installation-update#yaml-mode">&raquo;&nbsp;in yaml-mode</a><br>
     <a href="installation-update#ui-mode">&raquo;&nbsp;in UI-mode</a><br>
     <a href="installation-update#previous-version">&raquo;&nbsp;from a previous versions</a>
@@ -57,19 +57,19 @@ This is a living project and all input is very welcome! If you configured and de
 </td>
 <td style="vertical-align: top;">
   <p>
-    <a href="usage.md">Usage</a><br>
-    <a href="usage-first_page.md">&raquo;&nbsp;your first page</a><br>
-    <a href="usage-template_list.md">&raquo;&nbsp;list of templates (usage)</a><br>
-    <a href="usage-changing_template.md">&raquo;&nbsp;changing a template</a><br>
-    <a href="usage-examples.md">&raquo;&nbsp;examples</a>
+    <a href="usage">Usage</a><br>
+    <a href="usage-first_page">&raquo;&nbsp;your first page</a><br>
+    <a href="usage-template_list">&raquo;&nbsp;list of templates (usage)</a><br>
+    <a href="usage-changing_template">&raquo;&nbsp;changing a template</a><br>
+    <a href="usage-examples">&raquo;&nbsp;examples</a>
   </p>
 </td>
 <td style="vertical-align: top;">
   <p>
-    <a href="development.md">Development</a><br>
-    <a href="development-custom_card.md">&raquo;&nbsp;a custom-card</a><br>
-    <a href="development-list_templates.md">&raquo;&nbsp;list of templates</a><br>
-    <a href="development-legacy_templates.md">&raquo;&nbsp;legacy templates</a>
+    <a href="development">Development</a><br>
+    <a href="development-custom_card">&raquo;&nbsp;a custom-card</a><br>
+    <a href="development-list_templates">&raquo;&nbsp;list of templates</a><br>
+    <a href="development-legacy_templates">&raquo;&nbsp;legacy templates</a>
   </p>
 </td>
 </tr>
