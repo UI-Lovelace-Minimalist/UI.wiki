@@ -682,7 +682,7 @@ label: 'Subtitle'
 ### Vertical buttons  
 Vertical buttons are just another style of buttons, mainly you can display an icon, a state *and* a label, all aligned vertically. 
 
-> In previous versions of this "theme" these buttons were called *scenes*, as these were primarly used for showing different presence states. If you still want to use these as in previous versions, please refer to the [examples page](examples.md).
+> In previous versions of this "theme" these buttons were called *scenes*, as these were primarly used for showing different presence states. If you still want to use these as in previous versions, please refer to the [examples page](examples).
 
 ![Scene](./screenshots/scene.gif)
 

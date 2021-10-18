@@ -9,7 +9,7 @@ So now that you got the "theme" installed, let's start by setting up your first 
 
 ### <a name="yaml-mode"></a>The start in `yaml`-mode 
 1. <u>**What you need to have before you start**</u>  
-   As for the install and all things YAML, you should have a good editor to do the following steps. If you used [our guide](installation-yaml.md) for installation, we already named our favorites.  
+   As for the install and all things YAML, you should have a good editor to do the following steps. If you used [our guide](installation-yaml) for installation, we already named our favorites.  
 
    > **Note:** *As you know, indentation matters in yaml. In our code examples underneath we take care of the indentation. If you do changes like setting another `horizontal-stack`, please take care of that yourself. Otherwise some weird things can happen to this layout.*    
 
@@ -73,7 +73,7 @@ So now that you got the "theme" installed, let's start by setting up your first 
      &raquo; a template "edge"  
 1. <u>**Your template**</u>  
    Now we finally move to the fun part, we choose some templates to use in our layout.  
-   1. Go to our [list of templates](usage-template_list.md) and choose which chip/card you want.  
+   1. Go to our [list of templates](usage-template_list) and choose which chip/card you want.  
    1. Open the '"View" code' pulldown and copy the code for `yaml`-mode.  
       > **Note:** *the code in this column is correctly indented in itself, but we don't know how your setup looks like, so you have to take care of the indentation this code needs.  
       > Just take the surrounding cards as a guide, eg. the template "edge" is correctly positioned (indented).*   
@@ -137,7 +137,7 @@ While configuring your views, we suggest you take note of these few things:
       ```
 1. <u>**Choose a template**</u>  
    This is the part, where you decide what you want to show.  
-   1. Go to our [list of templates](usage-template_list.md) and choose which chip/card you want.  
+   1. Go to our [list of templates](usage-template_list) and choose which chip/card you want.  
    1. Open the '"View" code' pulldown and copy the code for `UI`-mode.  
 1. <u>**Back to the card configuration**</u>
    1. Go back to the "card configuration screen" and select the code (`type: custom:button-card`)  

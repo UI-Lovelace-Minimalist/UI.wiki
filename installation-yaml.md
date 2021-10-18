@@ -1,7 +1,7 @@
 ## Installation for yaml-mode  
 This "theme" needs a little work and configuration before you can first use it, but don't worry, we have made it as easy as possible. This "tutorial" shows you, how to set this "theme" up in `yaml`-mode until the first use.  
 
-> **Note:** *these are the installation instructions, if you use `yaml`-mode! We do not recommend `UI`-mode, but if you really need to go with it, than use [these instructions](installation-ui.md).*  
+> **Note:** *these are the installation instructions, if you use `yaml`-mode! We do not recommend `UI`-mode, but if you really need to go with it, than use [these instructions](installation-ui).*  
 
 So let's get started!  
 
@@ -42,7 +42,7 @@ So let's get started!
        └── configuration.yaml (from HA)
        └── other files from Home Assistant, eg. home-assistant.log
      ```  
-   * If you want to use a language other than english, [see the paragraph at the end of this page](#installation-yaml.md#installation-of-non-english-languages) for more information about non-english languages.  
+   * If you want to use a language other than english, [see the paragraph at the end of this page](#installation-yaml#installation-of-non-english-languages) for more information about non-english languages.  
 
 1. <u>**Installing the lovelace-custom-cards**</u>  
    Some of our cards need lovelace-custom-cards to work correctly. To install these, we highly recommend to use HACS, as it is the easiest and safest way to install and maintain (update) these cards. Here is a list of the required cards:  
@@ -148,7 +148,7 @@ So let's get started!
 1. <u>**Start editing**</u>  
    Now that you have a first look at your new design, you can start using it by adding other buttons.  
    
-This tutorial ends here, if you want to see how to *use* this "theme", check out [this page](usage-first_page.md). If you want language specific settings see the next paragraph.
+This tutorial ends here, if you want to see how to *use* this "theme", check out [this page](usage-first_page). If you want language specific settings see the next paragraph.
 
 ## Installation of non-english languages
 If you use this "theme" in another language than english, you might want to have your states in your language. Unfortunately it is sometimes not possible to use the already translated strings from Home Assistant, so we found a simple solution for this. We offer language specific strings for the main templates, and for `custom-cards` as well (as long as they are provided by the author).

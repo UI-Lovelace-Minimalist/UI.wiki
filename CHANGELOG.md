@@ -1,5 +1,9 @@
 # UI-Lovelace-Minimalist CHANGELOG Wiki  
 
+## Version 1.0.1
+### Changed
+* changed all links with file extension *.md*
+
 ## Version 1.0.0  
 ### Initial release  
 Initial release of the wiki  

@@ -21,7 +21,7 @@ This "theme" is designed with an open structure in mind, that's why it is possib
 * Check, if the folder `languages` is available in the `custom-cards` folder. This is only the case, if the `custom-card` needs specific language variables.  
   If this folder is present, you need to take care, that **only ONE** language file is used by **deleting all but one**. If more than one language file is present, the language strings will possibly get messed up and you may find a mix between all provided languages. 
 
-> If you want to develop and share your card with the community, please [see this page](development-custom_card.md) to get further information.  
+> If you want to develop and share your card with the community, please [see this page](development-custom_card) to get further information.  
 
 ### <a name="list-special-custom-cards"></a>List of custom cards (in alphabetical order) included in the download  
 

@@ -24,6 +24,6 @@ These are the differences between the two methods:
 
 Whatever way you choose, here are the instructions:  
 
-*If you're using `yaml`-mode in your Lovelace configuration*, find the installation instructions [here](installation-yaml.md).  
-*If you're using `UI`-mode in your Lovelace configuration*, find the installation instructions [here](installation-ui.md).
+*If you're using `yaml`-mode in your Lovelace configuration*, find the installation instructions [here](installation-yaml).  
+*If you're using `UI`-mode in your Lovelace configuration*, find the installation instructions [here](installation-ui).
 

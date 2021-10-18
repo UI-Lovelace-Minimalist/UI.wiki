@@ -1,7 +1,7 @@
 ## Development  
 This "theme" was designed with an open structure in mind, so you can easily adapt and develop for it. 
 
-To get you started, take a look at our [custom-cards page](development-custom_card.md), to show you the system this "theme" uses internally.  
+To get you started, take a look at our [custom-cards page](development-custom_card), to show you the system this "theme" uses internally.  
 
 We also provide you with some extensive list of templates, that you can use to your likings and inherit from them.  
 

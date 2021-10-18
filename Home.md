@@ -44,15 +44,15 @@ This is a living project and all input is very welcome! If you configured and de
   <p>
     <a href="installation.md">Installation</a><br>
     <a href="installation-yaml.md">&raquo;&nbsp;in yaml-mode</a><br>
-    &nbsp;&nbsp;<a href="installation-yaml.md#installation-of-non-english-languages">&raquo;&nbsp;of non english language</a><br>
+    &nbsp;&nbsp;<a href="installation-yaml#installation-of-non-english-languages">&raquo;&nbsp;of non english language</a><br>
     <a href="installation-ui.md">&raquo;&nbsp;in UI-mode</a><br>
     <a href="installation-custom_cards.md">&raquo;&nbsp;of custom-cards</a>
   </p>
   <p>
     <a href="installation-update.md">Update</a><br>
-    <a href="installation-update.md#yaml-mode">&raquo;&nbsp;in yaml-mode</a><br>
-    <a href="installation-update.md#ui-mode">&raquo;&nbsp;in UI-mode</a><br>
-    <a href="installation-update.md#previous-version">&raquo;&nbsp;from a previous versions</a>
+    <a href="installation-update#yaml-mode">&raquo;&nbsp;in yaml-mode</a><br>
+    <a href="installation-update#ui-mode">&raquo;&nbsp;in UI-mode</a><br>
+    <a href="installation-update#previous-version">&raquo;&nbsp;from a previous versions</a>
   </p>
 </td>
 <td style="vertical-align: top;">

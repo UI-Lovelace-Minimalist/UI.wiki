@@ -10,7 +10,7 @@ To avoid this, we wrote up some instructions, how you can add your code without 
 ### Yaml-mode
 To make your life easy and to asure the next update will not brake anything, we recommend the following way to change settings.
 
-* Search for a chip or card on [this page](development-list_templates.md), that looks like the one you want to newly create.
+* Search for a chip or card on [this page](development-list_templates), that looks like the one you want to newly create.
 * Click on the "template name" to open the code view and copy the complete code.  
 * Go to your `config` folder of HA, go to the folder `minimalist_templates` and add a new folder.
 * Go into the newly created folder and add a new file. 
@@ -65,12 +65,12 @@ To make your life easy and to asure the next update will not brake anything, we 
 > **Note:** *What we did here, is setting up a new template (`paddy_chip_temperature`) that inherits all of its settings from the original template (`chip_temperature`). That means, without adding anything more to the code than name and template, you will get exactly the same chip/card, but you will have to call it with your name.  
 > That leaves you with a scaffold, where you just need to add changes to the original styling.*    
 
-If you are satisfied with your card, why not share it with the community? You can either post it in the [support thread](https://community.home-assistant.io/t/lovelace-ui-minimalist/322687?u=paddy0174) or take a look [at this page](development-custom_card.md), where we have some informations gathered for developing a custom card.  
+If you are satisfied with your card, why not share it with the community? You can either post it in the [support thread](https://community.home-assistant.io/t/lovelace-ui-minimalist/322687?u=paddy0174) or take a look [at this page](development-custom_card), where we have some informations gathered for developing a custom card.  
 
 ### UI-mode  
 Adding your custom code in `UI`-mode is taking place in your raw-config-editor.  
 
-* Search for a chip or card on [this page](development-list_templates.md), that looks like the one you want to newly create.
+* Search for a chip or card on [this page](development-list_templates), that looks like the one you want to newly create.
 * Click on the "template name" to open the code view and copy the complete code.  
 * Go to your Minimalist page in Home Assistant and open the three-dot-menu in the top right corner.
 * Choose "Edit dashboard" to go into edit mode, open the raw-config-editor via the three-dot-menu.

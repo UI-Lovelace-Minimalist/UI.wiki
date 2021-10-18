@@ -46,10 +46,10 @@ In the list above #5 enhances the normal `cards` with a "second line", that is u
 There are cases, actually a lot of them, where you want to change or extend existing template code. Doing this inside the code from the repository isn't a good idea, as the next update would overwrite your changes.  
 But don't worry, we have taken care of that and you can very easily extend our code with your own.  
 
-Take a look at this page: [Changing a template](usage-changing_template.md)  
+Take a look at this page: [Changing a template](usage-changing_template)  
 
 ### <a name="list-of-templates"></a>List of templates to use in "view"-files
-The following list is just an overview, you can find the extended list with example code, picture and description [here](usage-template_list.md).  
+The following list is just an overview, you can find the extended list with example code, picture and description [here](usage-template_list).  
 
 <table>
 <tr>
@@ -57,31 +57,31 @@ The following list is just an overview, you can find the extended list with exam
 <td></td>
 </tr>
 <tr>
-<td><a href="usage-template_list.md#chip_temperature">chip_temperature</a></td>
+<td><a href="usage-template_list#chip_temperature">chip_temperature</a></td>
 <td>This `chip` is to display a weather icon together with the outside and inside temperature.</td>
 </tr>
 <tr>
-<td><a href="usage-template_list.md#chip_icon_only">chip_icon_only</a></td>
+<td><a href="usage-template_list#chip_icon_only">chip_icon_only</a></td>
 <td>This `chip` displays just an icon.</td>
 </tr>
 <tr>
-<td><a href="usage-template_list.md#chip_icon_state">chip_icon_state</a></td>
+<td><a href="usage-template_list#chip_icon_state">chip_icon_state</a></td>
 <td>This `chip` displays an icon and a label, where the label can be any state of a sensor you configure.</td>
 </tr>
 <tr>
-<td><a href="usage-template_list.md#chip_icon_double_state">chip_icon_double_state</a></td>
+<td><a href="usage-template_list#chip_icon_double_state">chip_icon_double_state</a></td>
 <td>This `chip` displays an icon and a two labels, where each label can be any state of a sensor you configure.</td>
 </tr>
 <tr>
-<td><a href="usage-template_list.md#chip_back">chip_back</a></td>
+<td><a href="usage-template_list#chip_back">chip_back</a></td>
 <td>This is a `back-button`, primarly used if you switch between views and want a convenient way back. Set the `tap-action` to navigate back to the default view, eg. home.</td>
 </tr>
 <tr>
-<td><a href="usage-template_list.md#chip_presence_detection">chip_presence_detection</a></td>
+<td><a href="usage-template_list#chip_presence_detection">chip_presence_detection</a></td>
 <td>This `chip` shows you the actual presence in your home. Shows residents and guests (guests only if one or more).</td>
 </tr>
 <tr>
-<td><a href="usage-template_list.md#chip_power_consumption">chip_power_consumption</a></td>
+<td><a href="usage-template_list#chip_power_consumption">chip_power_consumption</a></td>
 <td>This `chip` shows you the electric consumption from a sensor. Configurable to show power (kWh) or price (currency).</td>
 </tr>
 <tr>
@@ -89,7 +89,7 @@ The following list is just an overview, you can find the extended list with exam
 <td></td>
 </tr>
 <tr>
-<td><a href="usage-template_list.md#card_title">card_title</a></td>
+<td><a href="usage-template_list#card_title">card_title</a></td>
 <td>Titles (and optionally subtitles) are used to seperate different areas in your design.</td>
 </tr>
 <tr>
@@ -97,15 +97,15 @@ The following list is just an overview, you can find the extended list with exam
 <td></td>
 </tr>
 <tr>
-<td><a href="usage-template_list.md#vertical_buttons">vertical_buttons</a></td>
+<td><a href="usage-template_list#vertical_buttons">vertical_buttons</a></td>
 <td></td>
 </tr>
 <tr>
-<td><a href="usage-template_list.md#vertical_buttons_blue">vertical_buttons_blue</a></td>
+<td><a href="usage-template_list#vertical_buttons_blue">vertical_buttons_blue</a></td>
 <td></td>
 </tr>
 <tr>
-<td><a href="usage-template_list.md#vertical_buttons_green">vertical_buttons_green</a></td>
+<td><a href="usage-template_list#vertical_buttons_green">vertical_buttons_green</a></td>
 <td></td>
 </tr>
 <tr>
@@ -113,63 +113,63 @@ The following list is just an overview, you can find the extended list with exam
 <td></td>
 </tr>
 <tr>
-<td><a href="usage-template_list.md#card_generic">card_generic</a></td>
+<td><a href="usage-template_list#card_generic">card_generic</a></td>
 <td>This is the `generic-card` to display values from a sensor, eg. to show humidity, your next waste collection date or whatever sensor value is provided.</td>
 </tr>
 <tr>
-<td><a href="usage-template_list.md#card_generic_swap">card_generic_swap</a></td>
+<td><a href="usage-template_list#card_generic_swap">card_generic_swap</a></td>
 <td>This is the same as the `generic-card`, but with *name* and *state* swapped.</td>
 </tr>
 <tr>
-<td><a href="usage-template_list.md#card_light">card_light</a></td>
+<td><a href="usage-template_list#card_light">card_light</a></td>
 <td>This is the `light-card`, used to toggle a light or a light group. Shows state of the light and, if available, brightness in %.</td>
 </tr>
 <tr>
-<td><a href="usage-template_list.md#card_light_slider">card_light_slider</a></td>
+<td><a href="usage-template_list#card_light_slider">card_light_slider</a></td>
 <td>The `light-slider-card` controls a light with the added possibilty to control the brightness of your light with a slider.</td>
 </tr>
 <tr>
-<td><a href="usage-template_list.md#card_power_outlet">card_power_outlet</a></td>
+<td><a href="usage-template_list#card_power_outlet">card_power_outlet</a></td>
 <td>This is the `power-outlet-card`. It shows you the state of a power outlet, and if configured, the actual power consumption of the power outlet.</td>
 </tr>
 <tr>
-<td><a href="usage-template_list.md#card_binary_sensor">card_binary_sensor</a></td>
+<td><a href="usage-template_list#card_binary_sensor">card_binary_sensor</a></td>
 <td>The `binary-sensor-card` is to show the state (on/off, open/close, etc.) of a binary sensor, eg. your garage door or a window contact sensor.</td>
 </tr>
 <tr>
-<td><a href="usage-template_list.md#card_input_boolean">card_input_boolean</a></td>
+<td><a href="usage-template_list#card_input_boolean">card_input_boolean</a></td>
 <td>The `input-boolean-card` is to switch an `input_boolean` on or off.</td>
 </tr>
 <tr>
-<td><a href="usage-template_list.md#card_navigate">card_navigate</a></td>
+<td><a href="usage-template_list#card_navigate">card_navigate</a></td>
 <td>The `card_navigate` is for navigating inside your HA dashboard(s).</td>
 </tr>
 <tr>
-<td><a href="usage-template_list.md#card_media_player">card_media_player</a></td>
+<td><a href="usage-template_list#card_media_player">card_media_player</a></td>
 <td>The `card_media_player` shows you the *app*, the *title* and the *album name* playing, if the data is available through HA. The *app* is shown via a different icon.</td>
 </tr>
 <tr>
-<td><a href="usage-template_list.md#card_media_player_with_control">card_media_player_with_control</a></td>
+<td><a href="usage-template_list#card_media_player_with_control">card_media_player_with_control</a></td>
 <td>This is the second `media-player-card`, in contrast to the first one above, it shows the cover art from your media player.</td>
 </tr>
 <tr>
-<td><a href="usage-template_list.md#card_battery">card_battery</a></td>
+<td><a href="usage-template_list#card_battery">card_battery</a></td>
 <td>The `battery-card` is a slightly enhanced `generic-card`, just to ease the use. You could always configure it from the `generic-card` yourself.</td>
 </tr>
 <tr>
-<td><a href="usage-template_list.md#card_person">card_person</a></td>
+<td><a href="usage-template_list#card_person">card_person</a></td>
 <td>The `card_person` shows if a person is `home` or `not_home`. If you have setup other [zones](https://www.home-assistant.io/integrations/zone/), it will show these as well.</td>
 </tr>
 <tr>
-<td><a href="usage-template_list.md#card_cover_with_buttons">card_cover_with_buttons *</a></td>
+<td><a href="usage-template_list#card_cover_with_buttons">card_cover_with_buttons *</a></td>
 <td>With the `cover-card` you have the state of your cover and on the second line UP / PAUSE / DOWN to control it.</td>
 </tr>
 <tr>
-<td><a href="usage-template_list.md#card_graph">card_graph *</a></td>
+<td><a href="usage-template_list#card_graph">card_graph *</a></td>
 <td>The `card_graph` shows an entity with the actual state and a *min-graph-card* integrated. This can be used for a thermostat to show the actual temperature and the history.</td>
 </tr>
 <tr>
-<td><a href="usage-template_list.md#card_media_player_with_controls">card_media_player_with_controls *</a></td>
+<td><a href="usage-template_list#card_media_player_with_controls">card_media_player_with_controls *</a></td>
 <td>With the `card_media_player_with_controls` you have the state of your media_player and on the second line PREVIOUS / PLAY-PAUSE / NEXT to control it.</td>
 </tr>
 <tr>

@@ -14,10 +14,10 @@ Updating this theme is a straightforwarded process and we tried to make it as ea
 1. Download this repository as a *zip file* to your computer. You can do so by clicking the green button in the top right with the lable "Code" and choosing "Download ZIP".
 1. Unpack the zip-file to a location of your choice on your computer.
 1. Copy the content (files **and** folders) of the folder `config` from this repository into your HomeAssistant `config` folder, overwriting the files with the downloaded (new) version.
-1. If you're using *language specific settings*, remember to also copy the language file! See [here](installation-yaml.md#installation-of-non-english-languages) for more details on language specific settings.
+1. If you're using *language specific settings*, remember to also copy the language file! See [here](installation-yaml#installation-of-non-english-languages) for more details on language specific settings.
 1. If you use `custom-cards` and followed the instructions to install them, everything is fine, they will not be overwritten or otherwise changed.  
 
-To check, which version you have installed, you can always find the version number(s) in the seperate file [changelog](CHANGELOG.md).  
+To check, which version you have installed, you can always find the version number(s) in the seperate file [changelog](CHANGELOG).  
 
 ### UI-mode
 Unfortunately, the update process for `UI`-mode is not as easy as in `yaml`-mode, but don't worry, you have done this before during your installation, so you will get this, promised!  
@@ -135,7 +135,7 @@ Let's see if we can get this done, so let's start!
      * Move into it and copy the file of the desired language, eg. `DE.yaml` or `FR.yaml`, into the folder `minimalist-templates` inside your HA `config` folder.  
      * ***IMPORTANT!*** Delete the file `EN.yaml` inside `minimalist-templates` or you will get weird language strings!  
 
-     [See this page for more details](installation-yaml.md#installation-of-non-english-languages) on how language files work in this "theme".  
+     [See this page for more details](installation-yaml#installation-of-non-english-languages) on how language files work in this "theme".  
 1. <u>**Installing the lovelace-cards**</u>  
    Some of our cards need lovelace-cards to work correctly. To install these, we highly recommend to use HACS, as it is the easiest and safest way to install and maintain (update) these cards. Here is a list of the required cards:  
 
@@ -173,7 +173,7 @@ Let's see if we can get this done, so let's start!
 
    Now open your view file (eg. `ui-lovelace.yaml`) in an editor. Depending on the way you installed these, you should know where to find them. I can give one hint, if you worked according to the instructions from HA, it should be a file in your `config` folder (or a sub-folder), that has a hyphen in the filename (eg. `ui-lovelace.yaml`), as this is a requirement from HA.   
    
-   Now some prerequisites to do before you start editing. Open [this page](development-legacy_templates.md) to find a complete list of all previously used template names and their substitutions in the new naming scheme. Leave this open, you'll need it.
+   Now some prerequisites to do before you start editing. Open [this page](development-legacy_templates) to find a complete list of all previously used template names and their substitutions in the new naming scheme. Leave this open, you'll need it.
 
    Find this line  
    ```yaml

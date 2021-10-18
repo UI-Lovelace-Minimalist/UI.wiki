@@ -107,4 +107,4 @@ So let's get started!
 1. <u>**Start editing**</u>  
    Now that you have a first look at your new design, you can start using it by adding other buttons.  
 
-This tutorial ends here, if you want to see how to *use* this "theme", check out [this page](usage-first_page.md).  
+This tutorial ends here, if you want to see how to *use* this "theme", check out [this page](usage-first_page).  
