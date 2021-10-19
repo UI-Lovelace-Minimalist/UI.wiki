@@ -9,7 +9,7 @@ If you have configured something great for this theme, like a new card, you migh
   Name the folder and file to your liking (preferably describing your chip/card), <b>but you must add the prefix <i>custom_</i></b> to both, the folder and the file name. Otherwise the file will not be correctly included!  
   Example: *custom_card_paddy_temperature/custom_card_paddy_temperature.yaml*
 * Now open the newly created file and start working on your definitions. Please see [order](#order) for the prefered structure of your definition.
-* You can use and inherit all `template definitions`, that are available through the main *button_card_templates.yaml* of this theme. See the [readme]() for all definitions, including [internal templates]().  
+* You can use and inherit all `template definitions`, that are available through the main *button_card_templates.yaml* of this theme. See the [here](development-list_templates) for all definitions, including internal templates.  
 * If you need to use language specific strings, please see [here](#language-specific-strings).
 * Please don't inherit from other `custom-cards`, as the user might not have installed that card! If you really need to inherit from other `custom-cards`, you should clearly state this in your readme file!
 * To test your new code, copy the folder and its contents to the folder `minimalist-templates` in your `config` folder in HA.

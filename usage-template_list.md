@@ -72,21 +72,21 @@ variables:
 <th>Explanation</th>
 </tr>
 <tr>
-<td><img src="https://via.placeholder.com/20/3d5afe/000000?text=+" alt="variable" title="variable"></td>
+<td><img src="https://via.placeholder.com/10/3d5afe/000000?text=+" alt="variable" title="variable"></td>
 <td>ulm_chip_temperature_inside</td>
 <td>sensor.livingroom_temperature</td>
 <td>yes</td>
 <td>This is the sensor that provides your inside temperature. The state of this sensor should represent a numeric value (°C or °F doesn't matter).</td>
 </tr>
 <tr>
-<td><img src="https://via.placeholder.com/20/3d5afe/000000?text=+" alt="variable" title="variable"></td>
+<td><img src="https://via.placeholder.com/10/3d5afe/000000?text=+" alt="variable" title="variable"></td>
 <td>ulm_chip_temperature_outside</td>
 <td>sensor.outside_temperature</td>
 <td>yes</td>
 <td>This is the sensor that provides your outside temperature. If you want to use eg. a temperature value from your weather provider, you'd need to setup a template sensor first. The state of this sensor should represent a numeric value (°C or °F doesn't matter).</td>
 </tr>
 <tr>
-<td><img src="https://via.placeholder.com/20/3d5afe/000000?text=+" alt="variable" title="variable"></td>
+<td><img src="https://via.placeholder.com/10/3d5afe/000000?text=+" alt="variable" title="variable"></td>
 <td>ulm_chip_temperature_weather</td>
 <td>weather.accu_weather</td>
 <td>yes</td>
@@ -574,14 +574,14 @@ variables:
 <th>Explanation</th>
 </tr>
 <tr>
-<td><img src="https://via.placeholder.com/20/3d5afe/000000?text=+" alt="variable" title="variable"></td>
+<td><img src="https://via.placeholder.com/10/3d5afe/000000?text=+" alt="variable" title="variable"></td>
 <td>ulm_chip_electric_consumption</td>
 <td>sensor.my_electric_power_consumption</td>
 <td>yes</td>
 <td>This is your consumed energy. This is the sensor, that shows how many *kWh*s are consumed.</td>
 </tr>
 <tr>
-<td><img src="https://via.placeholder.com/20/3d5afe/000000?text=+" alt="variable" title="variable"></td>
+<td><img src="https://via.placeholder.com/10/3d5afe/000000?text=+" alt="variable" title="variable"></td>
 <td>ulm_chip_electric_price</td>
 <td>sensor.my_electric_power_price</td>
 <td>no</td>

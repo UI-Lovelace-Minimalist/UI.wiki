@@ -110,7 +110,7 @@ What we are doing here, is configuring a row (horizontal-stack) where you put th
 While configuring your views, we suggest you take note of these few things:  
 * Every row in your layout should be a `horizontal-stack`-card, even if you only put one `button-card` in it!  
 * For the row(s) where you set chips, the `horizontal-stack` is mandatory!  
-* Use the template "[card_title]()" to get kind of a divider between different blocks of buttons.  
+* Use the template "[card_title](usage-template_list#card_title)" to get kind of a divider between different blocks of buttons.  
 * We suggest to use our template `edge` to surround your buttons inside the horizontal-stack. That means, the first and the last card in your horizontal-stack should be:  
   
   ```yaml
@@ -120,7 +120,7 @@ While configuring your views, we suggest you take note of these few things:
 
   This template does not do much, but sometimes it is necessary to get just that little more padding for a card, to shift the position just a little bit. I use this template in every horizontal-stack, you never know, when you need it.  
 
-  Now that you have your first design configured, you can built up on that. Take a look at our [example page](), maybe you find something interesting that you can modify to your needs.  
+  Now that you have your first design configured, you can built up on that. Take a look at our [example page](usage-examples), maybe you find something interesting that you can modify to your needs.  
 
 ### <a name="ui-mode"></a>The start in `UI`-mode
 
@@ -168,7 +168,7 @@ What we are doing here, is configuring a row (horizontal-stack) where you put th
 While configuring your views, we suggest you take note of these few things:  
 * Every line in your layout should be a `horizontal-stack`-card, even if you only put one `button-card` in it!  
 * For the line(s) where you set chips, the `horizontal-stack` is mandatory!  
-* Use the template "[card_title]()" to get kind of a divider between different blocks of buttons.  
+* Use the template "[card_title](usage-template_list#card_title)" to get kind of a divider between different blocks of buttons.  
 * We suggest to use our template `edge` to surround your buttons inside the horizontal-stack. That means, the first and the last card in your horizontal-stack should be:  
   
   ```yaml
@@ -178,4 +178,4 @@ While configuring your views, we suggest you take note of these few things:
 
   This template does not do much, but sometimes it is necessary to get just that little more padding for a card, to shift the position just a little bit. I use this template in every horizontal-stack, you never know, when you need it.  
 
-  Now that you have your first design configured, you can built up on that. Take a look at our [example page](), maybe you find something interesting that you can modify to your needs.  
+  Now that you have your first design configured, you can built up on that. Take a look at our [example page](usage-examples), maybe you find something interesting that you can modify to your needs.  

@@ -42,7 +42,7 @@ So let's get started!
        └── configuration.yaml (from HA)
        └── other files from Home Assistant, eg. home-assistant.log
      ```  
-   * If you want to use a language other than english, [see the paragraph at the end of this page](#installation-yaml#installation-of-non-english-languages) for more information about non-english languages.  
+   * If you want to use a language other than english, [see the paragraph at the end of this page](#installation-of-non-english-languages) for more information about non-english languages.  
 
 1. <u>**Installing the lovelace-custom-cards**</u>  
    Some of our cards need lovelace-custom-cards to work correctly. To install these, we highly recommend to use HACS, as it is the easiest and safest way to install and maintain (update) these cards. Here is a list of the required cards:  
